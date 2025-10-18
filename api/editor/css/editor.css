@@ -1,0 +1,90 @@
+#${selectorId} {
+    display: flex;
+    background: #adadad;
+}
+#${selectorId} .codeContainer {
+    position: relative;
+    background: #252525;
+    width: 100%;
+    display: flex;
+}
+#${selectorId} #linenumber {
+    background: #454545;
+    color: #ffffff;
+    width: 50px;
+    height: 100%;
+    border-right: solid 1px #adadff;
+    overflow: scroll;
+    white-space: pre;
+    font-size: ${this.fontSize ?? "12pt"};
+    font-family: ${this.fontFamily ?? "monospace"};
+    line-height: ${this.lineHeight ?? "1.5"};
+}
+#${selectorId} .codeContainer #editor {
+    background: none;
+    resize: none;
+    outline: none;
+    color: transparent;
+    caret-color: #adadff;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    border: none;
+    overflow: scroll;
+    border-right: solid 1px #adadff;
+    white-space: pre;
+    font-size: ${this.fontSize ?? "12pt"};
+    font-family: ${this.fontFamily ?? "monospace"};
+    line-height: ${this.lineHeight ?? "1.5"};
+    z-index: 1000;
+}
+#${selectorId} .codeContainer #editor::-webkit-scrollbar,
+#${selectorId} .codeContainer #highlight::-webkit-scrollbar,
+#${selectorId} #linenumber::-webkit-scrollbar {
+    display: block;
+    width: 10px;
+    height: 10px;
+}
+#${selectorId} .codeContainer #editor::-webkit-scrollbar-track,
+#${selectorId} .codeContainer #highlight::-webkit-scrollbar-track,
+#${selectorId} #linenumber::-webkit-scrollbar-track
+{
+    background: #353535;
+    width: 10px;
+    height: 10px;
+}
+#${selectorId} .codeContainer #editor::-webkit-scrollbar-corner,
+#${selectorId} .codeContainer #highlight::-webkit-scrollbar-corner,
+#${selectorId} #linenumber::-webkit-scrollbar-corner
+{
+    display: none;
+    background: none;
+}
+#${selectorId} .codeContainer #highlight::-webkit-scrollbar-track,
+#${selectorId} #linenumber::-webkit-scrollbar-track {
+    display: none;
+}
+#${selectorId} .codeContainer #editor::-webkit-scrollbar-thumb {
+    background: #adadad;
+    width: 10px;
+    height: 10px;
+    cursor: pointer;
+}
+#${selectorId} .codeContainer #highlight {
+    position: absolute;
+    background: #252525;
+    resize: none;
+    outline: none;
+    color: #ffffff;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    border: none;
+    border-right: solid 1px #adadff;
+    overflow: scroll;
+    white-space: pre;
+    font-size: ${this.fontSize ?? "12pt"};
+    font-family: ${this.fontFamily ?? "monospace"};
+    line-height: ${this.lineHeight ?? "1.5"};
+}
+    

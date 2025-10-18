@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OMETRON Editor</title>
+
+    <!-- Link To CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Title Bar : -->
+    <header class="titleBar">
+        <div class="appTitle"></div>
+        <button class="titleButton red" onclick="titlebarControls('close')">x</button>
+    </header>
+
+    <!-- Content : -->
+    <div class="contentContainer">
+        <nav class="navbar">
+            <button onclick="getValue()">Get Values</button>
+            <button onclick="runProgram()">Run Program</button>
+        </nav>
+        <nav class="tabs">
+            <button onclick="openType('layout')">Layout</button>
+            <button onclick="openType('style')" >Style</button>
+            <button onclick="openType('properties')" >Properties</button>
+            <button onclick="openType('script')" >Script</button>
+        </nav>
+        <div class="v-split">
+            <div id="box"></div>
+        </div>
+    </div>
+
+    <!-- Root Script : -->
+    <script>
+        function titlebarControls(control) {
+            switch (control) {
+                case "close":
+                    window.close();
+                    break;
+            }
+        }
+        document.querySelector(".titleBar .appTitle").textContent =  document.querySelector("head title").textContent;
+    </script>
+
+    <!-- External Scripting : -->
+     <script src="data/code.js"></script>
+    <script src="api/editor/js/loader.js"></script>
+    <script src="api/parser/js/parser.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
